@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>History</title>
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      font-family: Arial;
+      padding: 20px;
+    }
+    .item {
+      padding: 10px;
+      border-bottom: 1px solid #444;
+      font-size: 18px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>📜 Calculation History</h2>
+<div id="list"></div>
+<button onclick="back()">⬅ Back</button>
+
+<script>
+let history = JSON.parse(localStorage.getItem("history")) || [];
+document.getElementById("list").innerHTML =
+  history.map(h => `<div class="item">${h}</div>`).join("");
+
+function back() {
+  location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

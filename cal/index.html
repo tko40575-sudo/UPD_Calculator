@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Calculator</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpg" href="favicon.jpg">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculator">
+
+    <!-- Greeting (typing animation) -->
+    <div class="greeting">
+      <span id="greet-text"></span>
+    </div>
+
+    <!-- Display + History -->
+    <div class="top">
+      <button class="history-btn" onclick="goHistory()">📜</button>
+      <div id="display" class="display"></div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button onclick="action('clear')">C</button>
+      <button onclick="action('/')">÷</button>
+      <button onclick="action('*')">×</button>
+      <button onclick="action('del')">⌫</button>
+
+      <button onclick="action('7')">7</button>
+      <button onclick="action('8')">8</button>
+      <button onclick="action('9')">9</button>
+      <button onclick="action('-')">−</button>
+
+      <button onclick="action('4')">4</button>
+      <button onclick="action('5')">5</button>
+      <button onclick="action('6')">6</button>
+      <button onclick="action('+')">+</button>
+
+      <button onclick="action('1')">1</button>
+      <button onclick="action('2')">2</button>
+      <button onclick="action('3')">3</button>
+      <button class="equal" onclick="calculate()">=</button>
+
+      <button class="zero" onclick="action('0')">0</button>
+      <button onclick="action('.')">.</button>
+      <button onclick="percent()">%</button>
+      <button onclick="memoryRecall()">MR</button>
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
